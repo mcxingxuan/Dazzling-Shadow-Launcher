@@ -1,0 +1,44 @@
+炫影 Dazzling Shadow Launcher · 第三方组件声明（Windows x64 · v2.0.0）
+=====================================================================
+
+本版本以 GPL-3.0 发布，完整源码与构建方式见随包 README 与仓库。
+
+1. Avalonia UI 11.3 / Avalonia.Themes.Fluent
+   - 用途：跨平台 XAML 界面框架。
+   - 许可：MIT。
+   - 源码：https://github.com/AvaloniaUI/Avalonia
+
+2. Skia / SkiaSharp
+   - 用途：Avalonia 渲染后端，液态背景与自绘控件。
+   - 许可：BSD-3-Clause。
+   - 源码：https://github.com/mono/SkiaSharp
+
+3. .NET 8 运行时
+   - 用途：自包含单文件运行时。
+   - 许可：MIT。
+   - 源码：https://github.com/dotnet/runtime
+
+4. Noto Sans CJK SC
+   - 用途：界面内嵌中文字体。
+   - 许可：SIL Open Font License 1.1。
+   - 来源：https://github.com/notofonts/noto-cjk
+
+5. 陶瓦 Terracotta 0.4.2（桌面联机核心）
+   - 用途：局域网 P2P 联机。以独立进程运行，通过本机回环 HTTP 接口通信，未修改上游代码。
+   - 许可：AGPL-3.0-or-later（附打包例外），全文见 licenses/Terracotta-LICENSE.txt。
+   - 源码：https://github.com/burningtnt/Terracotta
+
+6. Minecraft / Mojang 服务
+   - 本软件不是 Mojang 或 Microsoft 的官方产品，与 Mojang Studios 无隶属关系。
+   - 版本清单、资源、账户登录均调用 Mojang 公开接口，使用需遵守 Minecraft EULA。
+
+7. 服务端核心（仅在用户操作时按需下载，不随包分发）
+   - Paper    https://papermc.io        PaperMC 项目许可（GPL-3.0 衍生）
+   - Leaves   https://leavesmc.org      Leaves 项目许可（GPL-3.0 衍生）
+   - Luminol / Lophine  https://luminolsuki.moe   LophineLabs 项目许可（GPL-3.0 衍生）
+   - Mohist   https://www.mohistmc.cn   Mohist 项目许可（GPL-3.0）；项目已于 2025 年停更
+   各核心的版权与许可归其各自作者所有，本软件只负责下载与进程托管。
+
+PCL / PCL-FE 社区维护的 WikiEntries
+   - 用途：资源社区 slug → 中文名映射（src/Dsl.App/Assets/Community/community-names.txt）。
+   - 来源：PCL 开源仓库，仅提取 Modrinth slug 与中文名，未复制程序代码。
